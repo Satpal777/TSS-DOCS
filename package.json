@@ -9,17 +9,17 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "lucide-react": "^0.577.0",
-    "next": "16.5.3",
-    "react": "19.3.1",
-    "react-dom": "19.3.1",
-    "tea-simple-smart-css": "1.0.4"
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tea-simple-smart-css": "^1.0.4"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "typescript": "^7"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
   },
   "ignoreScripts": [
     "sharp",
@@ -28,5 +28,9 @@
   "trustedDependencies": [
     "sharp",
     "unrs-resolver"
-  ]
+  ],
+  "overrides": {
+    "baseline-browser-mapping": "^2.11.46",
+    "source-map-js": "^1.3.0"
+  }
 }
